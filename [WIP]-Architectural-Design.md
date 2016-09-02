@@ -14,4 +14,4 @@ The thought process behind choosing this stack is that everything is free, open-
 I'm going to place various tutorials here as I use them, if they're any good.
 
 ### MongoDB
-- <http://www.tutorialspoint.com/mongodb/> - Working through this one now. It's got some grammatical errors but so far it's informative.
+- <http://www.tutorialspoint.com/mongodb/index.htm> - Working through this one now. It's got some grammatical errors but so far it's informative.
