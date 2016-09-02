@@ -18,17 +18,30 @@ I'm going to place various tutorials here as I use them, if they're any good.
 
 ### Notes
 nodejs - v4.5.0 LTS
+
 yeoman scaffolding: npm install -g yo gulp-cli generator-angular-fullstack
+
 updated npm with: npm install -g npm
+
 mongodb - Windows Server 2008 R2 64-bit and later, with SSL support x64 (3.2.9)
+
 	Setup data/db folder for MongoDB. Default for Windows is C:\data\db
+
 	To run MongoDB server, run mongod.exe located in MongoDB\Server\3.2\bin (should say waiting for connections)
+
 	If you put your data\db folder outside of the default location, you have to run mongod.exe with option --dbpath "<PATH>"
+
 	To run MongoDB client, run mongo.exe also located in MongoDB\Server\3.2\bin
+
 Robomongo - https://robomongo.org/ - a GUI admin client for mongodb, v0.9.0 RC9
+
 node-gyp: npm install node-gyp
+
 	Then, for Windows: npm install -global --production windows-build-tools
 
+
 optional:
+
 Brackets -> neon theme
+
 cmder -> console emulator for windows
