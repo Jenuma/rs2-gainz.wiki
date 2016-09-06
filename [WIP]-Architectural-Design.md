@@ -45,3 +45,6 @@ optional:
 Brackets -> neon theme
 
 cmder -> console emulator for windows
+
+### Angular Tips
+Angular has to be loaded on your page before your script file containing your controllers!
