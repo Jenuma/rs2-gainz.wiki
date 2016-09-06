@@ -30,7 +30,7 @@ You may want to work in a virtual environment so all of this is more controllabl
 
 1. Download and install [Node.js v4.5.0 LTS](https://nodejs.org/en/download/).
 2. Now that you have Node, you can update npm (a package manager for Node): `npm install -g npm`
-3. Download and install [MongoDB](https://www.mongodb.com/download-center#community) v3.2.9.
+3. Download and install [MongoDB v3.2.9](https://www.mongodb.com/download-center#community).
 4. Create `/data/db` directory for MongoDB. Default for Windows is `C:\data\db`.
 5. To run MongoDB server, run `mongod.exe` located in `MongoDB\Server\3.2\bin`. It should tell you it is waiting for connections. If you put `data/db` somewhere other than the default location, you have to run `mongod.exe` with option `--dbpath <PATH>`. This will have to be running anytime you want to manipulate the database so it might be worthwhile to have it run on startup, especially if you're not using the default path.
 6. To run the MongoDB client, run `mongo.exe`, also located in `MongoDB\Server\3.2\bin`. This CLI will allow you to manipulate your database and documents. I recommend also installing [Robomongo v0.9.0 RC9](https://robomongo.org/download). This is a graphical interface which makes working with your data infinitely easier.
