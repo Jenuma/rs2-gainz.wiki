@@ -31,7 +31,7 @@ def test_set_cog
 end
 ```
 - Sent-to-self: DO NOT TEST; Only this object can see private methods, and if all the public method tests that use them pass, testing them is redundant.
-- Outgoing: expect to send the command
+- Outgoing: expect to send the command.
 ```
 def test_notifies_observers_when_cogs_change
   @observer = Mock.new
