@@ -1,4 +1,3 @@
-# Architectural Design
 All architectural design decisions will be worked out here for the time being so we have a place to look at the evolution of the design whenever is convenient. When these decisions are finalized, this will likely become a "getting started" guide or something of that nature.
 
 ## Technologies
