@@ -45,4 +45,7 @@ You may want to work in a virtual environment so all of this is more controllabl
 14. Speaking of Git, you'll need some way to interface with this repo. If you just download Git (or cmder) you can work entirely through the command line, though this takes some getting used to. I'll keep a WIP guide to Git [here](https://github.com/Jenuma/rs2-gainz/wiki/Git-Crash-Course), or you can look up some tutorials on your own. If the command line seems too daunting, there are graphical interfaces available such as [GitHub Desktop](https://desktop.github.com/), which still allows you to use the command line when you need it, or [GitKraken](https://www.gitkraken.com/), which is entirely graphical.
 
 ### Misc Tips
-Angular has to be loaded on your page before your script file containing your controllers! Put the script tag for Angular before your script tag for your personal scripts. Some people recommend putting your personal scripts in the body tag rather than the head, but I dislike that approach personally.
+- Angular has to be loaded on your page before your script file containing your controllers! Put the script tag for Angular before your script tag for your personal scripts. Some people recommend putting your personal scripts in the body tag rather than the head, but I dislike that approach personally.
+- I set up a custom data directory for MongoDB. This is a pain to run manually every time you want to test an application, so I made a batch file:  
+`start "mongod" mongod.exe --dbpath <path>`  
+Just create a file called "mongod.bat" and paste the above command in, save, and double-click on it to launch the server.
