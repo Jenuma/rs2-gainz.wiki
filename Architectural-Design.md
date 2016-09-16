@@ -20,6 +20,8 @@ I'm going to place various tutorials here as I use them, if they're any good.
 
 ### AngularJS
 - <http://campus.codeschool.com/courses/shaping-up-with-angular-js> - This tutorial has been very good so far. Most other Angular tutorials I've found have not been.
+- <https://github.com/mgechev/angularjs-style-guide#directory-structure> - Angular Best-Practices Guide
+- <https://github.com/angular-app/angular-app> - Sample Angular App
 
 ### Node.js
 - No tutorials thus far.
