@@ -2,6 +2,8 @@
 
 There is an incredibly helpful [video](https://www.youtube.com/watch?v=URSWYvyc42M) on minimizing unit tests while maximizing their value, which is summarized below for convenience.
 
+We'll be using Jasmine to test our application. There's an amazing tutorial for it [here](https://evanhahn.com/how-do-i-jasmine/).
+
 ## Queries and Commands
 There are two types of messages: **queries**, which are statements that return some value and don't change anything; and **commands**, which don't return anything and change some value.
 
