@@ -14,4 +14,5 @@ I'm going to follow this guide but it isn't super necessary. It just might help 
 🔥 - `:fire:` - For removing files/dependencies/etc  
 📚 - `:books:` - For adding comments or other documentation  
 🔒 - `:lock:` - For dealing with security or authentication  
-✅ - `:white_check_mark:` - For adding tests  
+✅ - `:white_check_mark:` - For adding tests
+💎 - `:gem:` - For new releases
