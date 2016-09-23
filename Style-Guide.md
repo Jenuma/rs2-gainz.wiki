@@ -6,7 +6,6 @@ So far, here's a style guide for Angular: <https://github.com/johnpapa/angular-s
 I'm going to follow this guide but it isn't super necessary. It just might help us quickly identify commits.  
 
 🎨 - `:art:` - For improving UI style via CSS  
-🎩 - `:tophat:` - For style/best-practice revisions  
 🐞 - `:beetle:` - For bug patches  
 🚀 - `:rocket:` - For performance enhancements  
 🔑 - `:key:` - For key feature implementations, especially merge commits  
@@ -15,4 +14,5 @@ I'm going to follow this guide but it isn't super necessary. It just might help 
 📚 - `:books:` - For adding comments or other documentation  
 🔒 - `:lock:` - For dealing with security or authentication  
 ✔️  - `:heavy_check_mark:` - For adding tests  
-💎 - `:gem:` - For new releases
+💎 - `:gem:` - For new releases  
+🏭 - `:factory:` - For refactoring  
