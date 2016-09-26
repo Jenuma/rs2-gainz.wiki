@@ -7,8 +7,7 @@ I'm going to follow this guide but it isn't super necessary. It just might help 
 
 🎨 - `:art:` - For improving UI style via CSS  
 🐞 - `:beetle:` - For bug patches  
-🚀 - `:rocket:` - For performance enhancements  
-🔑 - `:key:` - For key feature implementations, especially merge commits  
+🚀 - `:rocket:` - For performance enhancements   
 🚧 - `:construction:` - For any commit that breaks some feature or test  
 🔥 - `:fire:` - For removing files/dependencies/etc  
 📚 - `:books:` - For adding comments or other documentation  
