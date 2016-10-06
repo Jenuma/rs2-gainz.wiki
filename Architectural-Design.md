@@ -51,3 +51,5 @@ You may want to work in a virtual environment so all of this is more controllabl
 - I set up a custom data directory for MongoDB. This is a pain to run manually every time you want to test an application, so I made a batch file:  
 `start "mongod" mongod.exe --dbpath <path>`  
 Just create a file called "mongod.bat" and paste the above command in, save, and double-click on it to launch the server.
+- [When to use `ng-include` versus directives](http://stackoverflow.com/questions/24171893/angularjs-nginclude-vs-directive)
+- [How to avoid Scope Soup in Angular](http://www.technofattie.com/2014/03/21/five-guidelines-for-avoiding-scope-soup-in-angular.html)
