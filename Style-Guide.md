@@ -5,7 +5,7 @@ So far, here's a style guide for Angular: <https://github.com/johnpapa/angular-s
 ## Loose style for commits
 I'm going to follow this guide but it isn't super necessary. It just might help us quickly identify commits.  
 
-🔑 - `:key:` - For new features
+🔑 - `:key:` - For new features  
 🎨 - `:art:` - For improving UI style via CSS  
 🐞 - `:beetle:` - For bug patches  
 🚀 - `:rocket:` - For performance enhancements   
